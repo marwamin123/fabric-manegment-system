@@ -1,5 +1,121 @@
 @import "tailwindcss";
 
-body , html{
+body,
+html {
     direction: rtl;
 }
+
+/* fonts */
+@font-face {
+    font-family: Vazirmatn-Black;
+    src: url(assets/font/Vazirmatn-Black.ttf);
+}
+
+@font-face {
+    font-family: Vazirmatn-Bold;
+    src: url(assets/font/Vazirmatn-Bold.ttf);
+}
+
+@font-face {
+    font-family: Vazirmatn-ExtraBold;
+    src: url(assets/font/Vazirmatn-ExtraBold.ttf);
+}
+
+@font-face {
+    font-family: Vazirmatn-ExtraLight;
+    src: url(assets/font/Vazirmatn-ExtraLight.ttf);
+}
+
+@font-face {
+    font-family: Vazirmatn-Light;
+    src: url(assets/font/Vazirmatn-Light.ttf);
+}
+
+@font-face {
+    font-family: Vazirmatn-Medium;
+    src: url(assets/font/Vazirmatn-Medium.ttf);
+}
+
+@font-face {
+    font-family: Vazirmatn-Regular;
+    src: url(assets/font/Vazirmatn-Regular.ttf);
+}
+
+@font-face {
+    font-family: Vazirmatn-SemiBold;
+    src: url(assets/font/Vazirmatn-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: Vazirmatn-Thin;
+    src: url(assets/font/Vazirmatn-Thin.ttf);
+}
+
+
+@theme {
+    /* Brand Colors */
+  --color-primary: #6D28D9;
+  --color-primary-hover: #5B21B6;
+  --color-primary-light: #7C3AED;
+  --color-primary-bg: #F5F3FF;
+
+  /* Sidebar */
+  --color-sidebar-bg: #17213F;
+  --color-sidebar-text: #FFFFFF;
+  --color-sidebar-active: #2563EB;
+
+  /* Background */
+  --color-bg-main: #F8F9FE;
+  --color-bg-card: #FFFFFF;
+  --color-bg-table: #F5F3FF;
+
+  /* Text */
+  --color-text-primary: #17213F;
+  --color-text-secondary: #64748B;
+  --color-text-muted: #94A3B8;
+
+  /* Border */
+  --border: #E5E7F2;
+
+  /* Status */
+  --color-success: #16A34A;
+  --color-success-bg: #DCFCE7;
+
+  --color-warning: #F59E0B;
+  --color-warning-bg: #FEF3C7;
+
+  --color--danger-bg: #FEE2E2;
+
+  --color-info: #3B82F6;
+  --color-info-bg: #DBEAFE;
+
+  /* Typography */
+  --font-Vazirmatn-Black:Vazirmatn-Black;
+  --font-Vazirmatn-bold:Vazirmatn-bold;
+  --font-Vazirmatn-ExtraBold:Vazirmatn-ExtraBold;
+  --font-Vazirmatn-ExtraLight:Vazirmatn-ExtraLight;
+  --font-Vazirmatn-Light:Vazirmatn-Light;
+  --font-Vazirmatn-Medium:Vazirmatn-Medium;
+  --font-Vazirmatn-Regular:Vazirmatn-Regular;
+  --font-Vazirmatn-SemiBold:Vazirmatn-SemiBold;
+  --font-Vazirmatn-Thin:Vazirmatn-Thin;
+
+
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+
+}
+
+

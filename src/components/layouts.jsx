@@ -31,7 +31,7 @@ const Layouts = () => {
       <aside
         className={`
           fixed md:static inset-y-0 right-0 z-40
-          w-64 md:w-64 lg:w-72 min-h-screen bg-blue-800 text-white
+          w-56 md:w-56 lg:w-56 min-h-screen bg-blue-800 text-white
           transform transition-transform duration-300 ease-in-out
           ${isOpen ? 'translate-x-0' : 'translate-x-full md:translate-x-0'}
         `}
@@ -40,7 +40,7 @@ const Layouts = () => {
       </aside>
 
       {/* بخش محتوای اصلی */}
-      <section className="flex-1 min-h-screen bg-amber-200 p-4">
+      <section className="flex-1 min-h-screen p-4">
         <Outlet />
       </section>
 
